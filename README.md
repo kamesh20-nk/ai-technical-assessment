@@ -25,13 +25,13 @@ pip install opencv-python numpy ultralytics
  Run
 
  Task 1 (Crop Pipeline)
-python3 crop_pipeline.py
+python3 task1_crop/crop_pipeline.py
 
  Task 2 (Traffic Pipeline)
-python3 traffic_pipeline.py
+python3 task2_traffic/traffic_pipeline.py
 
  Task 3 (Agent System)
-python3 agent_system.py
+python3 task3_ai/agent_system.py
 
 ---
 
@@ -48,10 +48,12 @@ python3 agent_system.py
 Dataset not included due to size constraints.
 Use:
 - DeepGlobe dataset
-- VisDrone dataset
+- VisDrone dataset(for demo leads to system hang)
 
 ---
 
  Notes
 
 This system is designed to be lightweight and runnable on limited hardware without GPU dependencies.
+
+With the help of LLM's like chatgpt and Claude(only to test pretrained models),I've used.

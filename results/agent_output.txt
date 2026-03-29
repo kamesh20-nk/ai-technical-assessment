@@ -1,0 +1,19 @@
+
+[Orchestrator] Deciding pipeline...
+Chosen Pipeline: traffic
+
+[Executor] Running pipeline...
+Result: {'type': 'traffic', 'mota': 0.7, 'vehicle_count': 15}
+
+[QC Agent] Evaluating results...
+QC: Traffic OK
+
+[Report Agent] Generating report...
+
+        Pipeline: traffic
+        QC: Traffic OK
+
+        Details:
+        Health Index: N/A
+        Vehicle Count: 15
+        
